@@ -1,7 +1,7 @@
 # List found movies
 
 ```js
-const TorrentLibrary = require("torrent-files-library");
+const mediaScan= require("mediascan");
 
 let paths = [
 	"D:\\DDL\\FILMS", // a path where I can find both movies and tv-series
@@ -9,7 +9,7 @@ let paths = [
 ];
 
 // create an instance
-let libInstance = new TorrentLibrary();
+let libInstance = new mediaScan();
 
 // add these paths inside this lib
 libInstance
