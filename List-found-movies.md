@@ -1,5 +1,3 @@
-# List found movies
-
 ```js
 const mediaScan= require("mediascan");
 
