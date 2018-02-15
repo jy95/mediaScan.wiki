@@ -1,5 +1,5 @@
 ```js
-const mediaScan= require("mediascan");
+const mediaScan = require("mediascan");
 
 let paths = [
     "D:/DDL/FILMS", // a path where I can find both movies and tv-series
