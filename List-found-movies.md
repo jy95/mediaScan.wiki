@@ -1,5 +1,5 @@
 ```js
-const mediaScan= require("mediascan");
+const MediaScan = require("mediascan");
 
 let paths = [
 	"D:\\DDL\\FILMS", // a path where I can find both movies and tv-series
@@ -7,7 +7,7 @@ let paths = [
 ];
 
 // create an instance
-let libInstance = new mediaScan();
+let libInstance = new MediaScan();
 
 // add these paths inside this lib
 libInstance
