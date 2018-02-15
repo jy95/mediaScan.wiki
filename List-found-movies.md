@@ -30,5 +30,5 @@ libInstance
 		console.log(err.message);
 	});
 ```
-![foundMovies](https://raw.githubusercontent.com/jy95/torrent-files-library/master/manual/assets/foundMovies.png)
+![fileMapping](https://raw.githubusercontent.com/jy95/torrent-files-library/master/manual/assets/fileMapping.png)
 
